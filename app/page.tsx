@@ -7,7 +7,7 @@ export default function Home() {
       <nav className="fixed left-0 right-0 top-0 z-50 flex items-center justify-between px-6 py-4 md:px-10">
         {/* Logo - Left */}
         <a href="#" className="text-sm font-semibold tracking-tight text-white transition-opacity hover:opacity-70">
-          {""}
+          Adham
         </a>
 
         {/* Nav Links - Center (hidden on mobile) */}
